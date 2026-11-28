@@ -16,3 +16,7 @@ The hardhat node runs as the `dex-app-hardhat` container of the
 
 A rollout restarts both containers of the pod, and this container deploys
 the contracts again when it starts (`scripts/prod/init.sh`).
+
+## License
+
+This repository is public for reading. All rights reserved by Kyle Park.
