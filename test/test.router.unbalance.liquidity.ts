@@ -36,7 +36,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
 
           await router.addLiquidity(
@@ -47,7 +47,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
         });
       });

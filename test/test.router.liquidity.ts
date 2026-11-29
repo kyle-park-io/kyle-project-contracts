@@ -44,7 +44,7 @@ describe('Test', function () {
                   '0',
                   '0',
                   admin.address,
-                  1,
+                  ethers.MaxUint256,
                 );
               } catch (err) {
                 console.log(err);
@@ -60,7 +60,7 @@ describe('Test', function () {
                   '0',
                   '0',
                   admin.address,
-                  1,
+                  ethers.MaxUint256,
                 );
               } catch (err) {
                 console.log(err);
@@ -104,7 +104,7 @@ describe('Test', function () {
                 '0',
                 '0',
                 admin.address,
-                1,
+                ethers.MaxUint256,
                 { value: ethers.parseEther('1') },
               );
             } catch (err) {
@@ -151,7 +151,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           let balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -173,7 +173,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -208,7 +208,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
             { value: ethers.parseEther('1') },
           );
           console.log("after : pair's totalsupply");
@@ -230,7 +230,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_AW_CONTRACT.totalSupply();

@@ -15,7 +15,7 @@ contract Router is IRouter {
   address public immutable WETH;
 
   modifier ensure(uint256 deadline) {
-    // require(deadline >= block.timestamp, "Router: EXPIRED");
+    require(deadline >= block.timestamp, "Router: EXPIRED");
     _;
   }
 

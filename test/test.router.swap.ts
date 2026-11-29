@@ -50,7 +50,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           let balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -65,7 +65,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_BC_CONTRACT.totalSupply();
@@ -79,7 +79,7 @@ describe('Test', function () {
             '0',
             [TOKEN_A_ADDRESS, TOKEN_B_ADDRESS, TOKEN_C_ADDRESS],
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -122,7 +122,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           let balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -137,7 +137,7 @@ describe('Test', function () {
             '0',
             '0',
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_BC_CONTRACT.totalSupply();
@@ -151,7 +151,7 @@ describe('Test', function () {
             '100000000000',
             [TOKEN_A_ADDRESS, TOKEN_B_ADDRESS, TOKEN_C_ADDRESS],
             admin.address,
-            1,
+            ethers.MaxUint256,
           );
           console.log("after : pair's totalsupply");
           balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -202,7 +202,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('1') },
             );
             console.log("after : pair's totalsupply");
@@ -218,7 +218,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -231,7 +231,7 @@ describe('Test', function () {
               '0',
               [WETH_ADDRESS, TOKEN_A_ADDRESS, TOKEN_B_ADDRESS],
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('0.01') },
             );
             console.log("after : pair's totalsupply");
@@ -280,7 +280,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('0.001') },
             );
             console.log("after : pair's totalsupply");
@@ -296,7 +296,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -309,7 +309,7 @@ describe('Test', function () {
               ethers.parseEther('0.001'),
               [WETH_ADDRESS, TOKEN_A_ADDRESS, TOKEN_B_ADDRESS],
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('1') },
             );
             console.log("after : pair's totalsupply");
@@ -363,7 +363,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             let balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -376,7 +376,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('0.001') },
             );
             console.log("after : pair's totalsupply");
@@ -391,7 +391,7 @@ describe('Test', function () {
               '0',
               [TOKEN_B_ADDRESS, TOKEN_A_ADDRESS, WETH_ADDRESS],
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             balance = await PAIR_AW_CONTRACT.totalSupply();
@@ -442,7 +442,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             let balance = await PAIR_AB_CONTRACT.totalSupply();
@@ -455,7 +455,7 @@ describe('Test', function () {
               '0',
               '0',
               admin.address,
-              1,
+              ethers.MaxUint256,
               { value: ethers.parseEther('0.001') },
             );
             console.log("after : pair's totalsupply");
@@ -470,7 +470,7 @@ describe('Test', function () {
               ethers.parseEther('100000000'),
               [TOKEN_B_ADDRESS, TOKEN_A_ADDRESS, WETH_ADDRESS],
               admin.address,
-              1,
+              ethers.MaxUint256,
             );
             console.log("after : pair's totalsupply");
             balance = await PAIR_AW_CONTRACT.totalSupply();
